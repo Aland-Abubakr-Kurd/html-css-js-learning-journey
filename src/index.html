@@ -1,0 +1,203 @@
+<!-- Author: Aland Abubakr -->
+<!-- GitHub: https://github.com/Aland-Abubakr-Kurd -->
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Character encoding for proper text display -->
+        <meta charset="UTF-8">
+
+        <!-- Makes the website responsive on different screen sizes -->
+        <meta name="viewport"
+              content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+
+        <!-- Ensures compatibility with older versions of Internet Explorer -->
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+        <!-- Title shown in browser tab -->
+        <title>Video Games Universe</title>
+
+        <!-- Link to external CSS file for styling -->
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <!-- Header section containing title, navigation, and intro -->
+    <header class="site-header">
+
+        <!-- Main title with click event (calls JavaScript function changeColor) -->
+        <h1 id="main-title" class="page-title" onclick="changeColor()">Video Games Universe</h1>
+
+        <!-- Subtitle/description of the website -->
+        <p class="site-subtitle">A website that explores the world of video games</p>
+
+        <!-- Navigation bar -->
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <!-- Each link scrolls to a section of the page -->
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#history" class="nav-link">History</a></li>
+                <li class="nav-item"><a href="#genres" class="nav-link">Genres</a></li>
+                <li class="nav-item"><a href="#consoles" class="nav-link">Consoles</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Sidebar-like section for fun facts -->
+        <aside class="did-you-know">
+            <h3>Did you Know?!</h3>
+            <p>The global gaming industry is worth over 180 billion dollars.</p>
+        </aside>
+
+        <!-- Intro video section with autoplay, muted, and loop -->
+        <section id="intro-video" class="video-container">
+            <video autoplay muted loop playsinline width="100%">
+                <!-- Video source file -->
+                <source src="../assets/Detroit.mp4" type="video/mp4">
+                <!-- Fallback text if video is unsupported -->
+                Your browser does not support the video tag.
+            </video>
+        </section>
+    </header>
+
+    <!-- Main content area -->
+    <main class="main-content">
+
+        <!-- Home section -->
+        <section id="home" class="content-section">
+            <h2>Welcome to the World of Video Games</h2>
+            <p>
+                Video games are a form of interactive entertainment that have evolved from simple 8-bit graphics to lifelike 3D experiences.
+                Today, gaming is a global industry that combines technology, storytelling, and art.
+            </p>
+        </section>
+
+        <!-- History section -->
+        <section id="history" class="content-section">
+            <h2>History of Video Games</h2>
+
+            <!-- Article for early gaming years -->
+            <article class="history-article">
+                <h3>Early Years (1970s–1980s)</h3>
+                <p>
+                    The history of video games began in the 1970s with the rise of arcade games and home consoles like the Atari 2600.
+                    Classics such as Pac-Man and Space Invaders became cultural icons.
+                </p>
+            </article>
+
+            <!-- Article for modern gaming -->
+            <article class="history-article">
+                <h3>The Modern Era (2000s–Present)</h3>
+                <p>
+                    Modern gaming offers cinematic experiences, online multiplayer modes, and virtual reality.
+                    Titles like The Legend of Zelda and Fortnite have defined modern generations of players.
+                </p>
+            </article>
+        </section>
+
+        <!-- Genres section -->
+        <section id="genres" class="content-section">
+            <h2>Popular Game Genres</h2>
+
+            <!-- Table displaying genres, examples, and features -->
+            <table class="genre-table" border="1">
+                <thead>
+                <tr>
+                    <th>Genre</th>
+                    <th>Example Games</th>
+                    <th>Main Features</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Action</td>
+                    <td>God of War, Devil May Cry</td>
+                    <td>Fast-paced combat and reflex-based gameplay</td>
+                </tr>
+                <tr>
+                    <td>Role-Playing (RPG)</td>
+                    <td>Final Fantasy, The Witcher 3</td>
+                    <td>Character progression and immersive storytelling</td>
+                </tr>
+                <tr>
+                    <td>Simulation</td>
+                    <td>The Sims, Flight Simulator</td>
+                    <td>Realistic world or life simulations</td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Consoles section -->
+        <section id="consoles" class="content-section">
+            <h2>Current-Gen Consoles</h2>
+            <p>Two of the most popular current-generation consoles are the PlayStation 5 and Xbox Series X.</p>
+
+            <!-- PlayStation 5 image and caption -->
+            <figure class="console-figure">
+                <img src="../assets/PS5Pro.jpg" alt="PlayStation 5 Console" width="350" class="console-img">
+                <figcaption>PlayStation 5</figcaption>
+            </figure>
+
+            <!-- Audio player for PS5 startup sound -->
+            <p>PlayStation 5 Startup Sound:</p>
+            <audio controls class="console-audio">
+                <source src="../assets/ps5-startup.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+            <!-- Xbox Series X image and caption -->
+            <figure class="console-figure">
+                <img src="../assets/XboxSeriesX.jpg" alt="Xbox Series X Console" width="350" class="console-img">
+                <figcaption>Xbox Series X</figcaption>
+            </figure>
+
+            <!-- Audio player for Xbox startup sound -->
+            <p>Xbox Series X Startup Sound:</p>
+            <audio controls class="console-audio">
+                <source src="../assets/xbox-series-x-startup.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <!-- Contact section with a form -->
+        <section id="contact" class="content-section">
+            <h2>Contact Us</h2>
+
+            <!-- Contact form (NOTE: uses button + JS instead of form submission) -->
+            <form class="contact-form">
+                <!-- Name input -->
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" class="form-input" required><br>
+
+                <!-- Email input -->
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" class="form-input" required><br>
+
+                <!-- Message textarea -->
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" class="form-input" rows="4" cols="30" placeholder="Write your message..."></textarea><br>
+
+                <!-- Button triggers JavaScript function submitForm() -->
+                <!-- NOTE: type="button" means the form will NOT submit automatically -->
+                <input type="button" value="Send" class="form-btn" onclick="submitForm()">
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="site-footer">
+        <p>
+            <!-- Copyright and last updated date -->
+            &copy; 2026 Video Game Universe | Last updated: <time datetime="2026-04-04">04/04/2026</time>
+        </p>
+    </footer>
+
+    <!-- Back to top link -->
+    <a href="#home" class="back-to-top">Top</a>
+
+    <!-- External JavaScript file -->
+    <script src="script.js"></script>
+
+    </body>
+</html>
